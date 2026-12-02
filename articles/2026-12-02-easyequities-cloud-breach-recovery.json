@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "slug": "2026-12-02-easyequities-cloud-breach-recovery",
+  "published_date": "2026-12-02",
+  "scope": "South Africa",
+  "service": "cybersecurity",
+  "title": "EasyEquities’ Six-Day Cyber Recovery: What the Cloud Breach Reveals",
+  "seo_title": "EasyEquities Cloud Breach and Recovery Explained",
+  "description": "EasyEquities spent six days rebuilding access after unauthorised cloud activity. Here is what is confirmed, what remains unknown and why recovery took time.",
+  "excerpt": "EasyEquities identified unauthorised access to its cloud environment on 25 November 2026 and restricted public access the next day. By 1 December, accounts were reconciled and core systems were being restored, but the incident still left important questions about personal information, availability and recovery dependencies.",
+  "category": "Cybersecurity and Resilience",
+  "keyphrase": "EasyEquities cloud security incident",
+  "search_intent": "Understand the confirmed facts, recovery timeline and unresolved questions surrounding the November 2026 EasyEquities cloud security incident in South Africa.",
+  "takeaways": [
+    "EasyEquities says it detected unauthorised cloud access on 25 November and restricted client access while independent specialists investigated.",
+    "Purple Group says client accounts were reconciled, all assets were accounted for and no assets left the platform.",
+    "The company says the incident was not ransomware, but it has not publicly identified the attacker or described what personal information may have been accessed.",
+    "Restoration required forensic preservation, large-scale credential rotation and the reconnection of suppliers and payment partners, not simply restarting a website.",
+    "The episode shows that service availability, customer communication and secure fallback channels are part of cyber resilience for South African digital platforms."
+  ],
+  "sections": [
+    {
+      "heading": "A security incident became a six-day service disruption",
+      "paragraphs": [
+        "EasyEquities says it detected unauthorised access to its cloud environment on 25 November 2026. Public access to EasyEquities and EasyCrypto was restricted as a precaution from 26 November while independent specialists investigated and the company secured its environment. The disruption continued through a sixth day, preventing clients from using normal online login and trading functions during a period when markets remained open.",
+        "On 1 December, Purple Group estimated that core services could become available after 20:00 SAST, but stressed that this was conditional on completing security-key rotations and reconnecting suppliers and partners. The EasyEquities incident page, updated at 19:34 that evening, still described client access as restricted and said services would return in stages. That is the latest detailed official written status used for this article, not a claim that every function was unavailable indefinitely."
+      ],
+      "source_refs": [1, 2, 5, 6]
+    },
+    {
+      "heading": "What EasyEquities has confirmed about the breach",
+      "paragraphs": [
+        "The company says the event involved unauthorised access to part of its cloud environment and was not a ransomware attack. It says its data was not encrypted, its teams retained access to production and non-production systems, and the initial access route was closed. Purple Group reported that approximately 0.03% of registered client accounts were accessed or targeted and that affected clients would be contacted directly.",
+        "On the financial side, Purple Group said client accounts had been fully reconciled against custodian and central securities depository records, all assets were accounted for and secure, and no assets left the platform. Those are important company statements, but they address asset integrity rather than every possible privacy or service-impact question. The investigation was still continuing, and the company had reported the incident to the Information Regulator and the Financial Sector Conduct Authority."
+      ],
+      "source_refs": [1, 2, 3]
+    },
+    {
+      "heading": "Why a secure recovery can take longer than a normal outage",
+      "paragraphs": [
+        "This was not described as a simple application failure. Before restoring public access, response teams had to preserve forensic evidence, reconcile holdings and balances, rebuild the login service with new keys, rotate credentials used by internal systems and external connections, and test services in controlled stages. At 14:00 on 1 December, Purple Group reported that 83% of the required key, password and credential rotation was complete.",
+        "The recovery also depended on organisations outside EasyEquities. Payment providers, custodians, partner applications and other suppliers needed to reconnect only after their security conditions were met. Withdrawals were to reopen after each payment provider passed a test transaction. This dependency chain helps explain why a company can say its core environment is secure while customer-facing access remains limited: assurance must extend across the connections that make the service usable."
+      ],
+      "source_refs": [1, 2, 5]
+    },
+    {
+      "heading": "Important questions are still unanswered",
+      "paragraphs": [
+        "EasyEquities has not publicly attributed the incident or released a detailed account of how the attacker entered the cloud environment. It has also not specified which categories of personal information may have been viewed in the accounts described as accessed or targeted. The difference between those words matters: targeting does not necessarily mean successful access, while access does not by itself show that data was copied or misused.",
+        "There is also no complete public account yet of the operational and financial consequences for clients who could not use normal trading and withdrawal functions. The company made a trading desk available as a contingency and said complaints could be lodged, but did not promise compensation. A technical briefing scheduled for 3 December may add detail, although security-sensitive information may reasonably remain undisclosed. Until then, claims about the attacker, stolen data or final cost would be speculative."
+      ],
+      "source_refs": [1, 2, 5, 6]
+    },
+    {
+      "heading": "Disclosure is part of the incident response",
+      "paragraphs": [
+        "South Africa’s Information Regulator says responsible parties must report security compromises regardless of their perceived level of risk and should notify affected data subjects as soon as reasonably possible. Its guidance recognises that an investigation need not be complete before notification and that an initial report can be updated as more information becomes available. EasyEquities’ sequence of client notices, market announcements and an incident FAQ reflects that developing-information model.",
+        "That does not remove the need for precision. Statements about secure assets, restored back-end services and restricted public access answer different questions and should not be treated as interchangeable. Readers need timestamps, a clear distinction between confirmed facts and ongoing investigation, and corrections when estimates change. For a financial platform, uncertainty about access can itself become a customer-harm issue even when balances remain intact."
+      ],
+      "source_refs": [1, 2, 4]
+    },
+    {
+      "heading": "The wider lesson for South African digital platforms",
+      "paragraphs": [
+        "The EasyEquities incident illustrates why cyber resilience is measured not only by whether money or data is stolen, but by whether essential services can continue safely while an investigation unfolds. A precautionary shutdown may reduce further harm, yet it also transfers risk to customers who cannot transact. Resilience therefore includes tested manual channels, current partner contact paths, clear service priorities and an honest account of which functions are actually available.",
+        "The evidence so far supports neither complacency nor catastrophe. Purple Group reports that assets remained secure and that the environment was restored in controlled stages, while material questions about personal information and the intrusion path remain open. The useful question for other South African platforms is not whether they can prevent every breach, but whether they can preserve evidence, rotate trust relationships and maintain critical customer access when prevention fails."
+      ],
+      "source_refs": [1, 2, 3, 4]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Security Incident November 2026",
+      "url": "https://www.easyequities.co.za/support/crucial-easyequities-documents/security-incident-november-2026",
+      "primary": true,
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "title": "Cybersecurity incident at EasyEquities update — restoration of services",
+      "url": "https://resources.easyequities.co.za/securityincidentcomms/PurpleGroup_SENS_20261201.pdf",
+      "primary": true,
+      "accessed_date": "2026-12-02",
+      "published_date": "2026-12-01"
+    },
+    {
+      "title": "Cybersecurity incident at EasyEquities update — phased platforms restoration",
+      "url": "https://www.purplegroup.co.za/results/full_results/2026/SENS%20Cybersecurity%20Incident%20Update%2030%20November%202026.pdf",
+      "primary": true,
+      "accessed_date": "2026-12-02",
+      "published_date": "2026-11-30"
+    },
+    {
+      "title": "Fact sheet: Handling of security compromises",
+      "url": "https://inforegulator.org.za/2025/08/19/fact-sheet-handling-of-security-compromises/",
+      "primary": true,
+      "accessed_date": "2026-12-02",
+      "published_date": "2025-08-19"
+    },
+    {
+      "title": "EasyEquities may be back online by Tuesday tonight",
+      "url": "https://techcentral.co.za/easyequities-back-online-tonight/288931/",
+      "primary": false,
+      "accessed_date": "2026-12-02",
+      "published_date": "2026-12-01"
+    },
+    {
+      "title": "EasyEquities expects to restore client access after 8pm",
+      "url": "https://www.moneyweb.co.za/news/companies-and-deals/easyequities-expects-to-restore-client-access-after-8pm/",
+      "primary": false,
+      "accessed_date": "2026-12-02",
+      "published_date": "2026-12-01"
+    }
+  ]
+}
