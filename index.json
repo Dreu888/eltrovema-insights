@@ -48,6 +48,10 @@
     {
       "slug": "2026-12-02-easyequities-cloud-breach-recovery",
       "sha256": "93b8f46039305503ace3ab2ea7baee6cc5741bfb1ee6fe7786a3fdc3ae843751"
+    },
+    {
+      "slug": "2026-12-03-ai-cryptography-warning-post-quantum-migration",
+      "sha256": "bd9f3c6b742e65e5fa59079a96252b4b3806d67a0ce23629b2fc4c8069488789"
     }
   ]
 }
