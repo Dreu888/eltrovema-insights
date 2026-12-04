@@ -52,6 +52,10 @@
     {
       "slug": "2026-12-03-ai-cryptography-warning-post-quantum-migration",
       "sha256": "bd9f3c6b742e65e5fa59079a96252b4b3806d67a0ce23629b2fc4c8069488789"
+    },
+    {
+      "slug": "2026-12-04-icasa-zero-rating-portal-mobile-data-access",
+      "sha256": "c29c4d7c69a59a73a2edc2817479fc3f72321892b27451ebe801912806fb8659"
     }
   ]
 }
