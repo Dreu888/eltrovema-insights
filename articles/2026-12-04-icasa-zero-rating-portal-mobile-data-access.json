@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "slug": "2026-12-04-icasa-zero-rating-portal-mobile-data-access",
+  "published_date": "2026-12-04",
+  "scope": "South Africa",
+  "service": "digital-transformation",
+  "title": "ICASA’s Zero-Rating Portal Is Live: What Free Mobile Access Will—and Will Not—Cover",
+  "seo_title": "ICASA Zero-Rating Portal: What Changes in 2027",
+  "description": "ICASA’s new portal could remove mobile-data charges from approved public-interest websites, but eligibility and technical limits will shape its reach.",
+  "excerpt": "ICASA launched a dedicated portal on 2 December 2026 for government departments and public benefit organisations seeking zero-rated mobile access. The system could reduce a real barrier to digital services, but approval is not automatic and external content, commercial services and foreign hosting remain outside the scheme.",
+  "category": "Connectivity and Digital Inclusion",
+  "keyphrase": "ICASA zero-rating portal South Africa",
+  "search_intent": "Explain who can use ICASA’s new zero-rating portal, what approved access covers, when mobile operators must implement it, and the practical implications for South African public digital services.",
+  "takeaways": [
+    "ICASA and ISPA launched the dedicated portal on 2 December 2026, ahead of the operators’ 15 January 2027 implementation deadline.",
+    "Eligible applicants are SARS-registered public benefit organisations and government departments operating under .gov.za domains.",
+    "Approval does not make every component of a website data-free: external links, embedded third-party content and commercial services are excluded.",
+    "The published rules require South African hosting and static IP information, which may force some applicants to reconsider their website architecture.",
+    "The portal simplifies administration, but its public value will depend on eligible organisations applying and mobile operators activating approved sites correctly."
+  ],
+  "sections": [
+    {
+      "heading": "A single portal replaces a fragmented application process",
+      "paragraphs": [
+        "On 2 December 2026, the Independent Communications Authority of South Africa launched what it describes as the country’s first dedicated portal for applications to zero-rate mobile content. The platform was developed and is hosted by the Internet Service Providers’ Association under a memorandum of understanding with ICASA. ICASA remains responsible for assessing applications and safeguarding the information submitted.",
+        "Zero-rating means that a mobile subscriber can visit approved content without that usage being deducted from a data bundle or charged at the normal tariff. The portal does not create a general free-internet service. It is an administrative route for eligible public-interest websites to join a list that mobile network operators must implement under conditions attached to spectrum awarded in the 2022 auction."
+      ],
+      "source_refs": [1, 4, 5]
+    },
+    {
+      "heading": "Who can apply and what the deadline means",
+      "paragraphs": [
+        "The eligible groups are public benefit organisations registered with the South African Revenue Service and government departments using .gov.za domains. Applicants must explain the social goods or services their websites provide. Government entities do not need to supply PBO registration proof, but they still need the domain, hosting and technical information required for assessment.",
+        "ICASA says successful bidders in the 2022 high-demand spectrum auction must implement the zero-rating obligation by 15 January 2027. That deadline applies to the licensees’ obligation; it does not mean every government or PBO website will automatically become free to access on that date. Each eligible organisation must apply, be assessed and then be activated by the participating networks."
+      ],
+      "source_refs": [1, 2, 3, 4]
+    },
+    {
+      "heading": "The technical rules narrow what can be zero-rated",
+      "paragraphs": [
+        "The 2024 Government Gazette notice requires applicants to provide static IPv4 and IPv6 addresses, active ports, server-name indication and hosting details. It says Cloudflare addresses and similar proxy addresses will not be onboarded, and only domains hosted in South Africa qualify. These conditions are important because many modern websites use global content-delivery networks, cloud platforms and security proxies that obscure or change the origin address.",
+        "The rules also exclude services operated for commercial gain. Embedded content and links hosted elsewhere are not zero-rated, while video and streaming should be limited to 480p. A qualifying website can therefore be free at its main address while a map, video, document viewer, analytics-dependent feature or third-party application still consumes data. Clear user communication will be necessary to prevent a ‘data-free’ label from creating the wrong expectation."
+      ],
+      "source_refs": [2, 3]
+    },
+    {
+      "heading": "Free access still comes with fair-use and security controls",
+      "paragraphs": [
+        "The published framework sets a fair-use limit of 300 MB per day and 2 GB per month per user. Mobile operators may block individual users or domains where those limits are exceeded, where content creates a security threat, or where exploitative tunnelling or other abuse is suspected. Normal data billing can resume for suspended content until the problem is resolved.",
+        "Those controls reflect a genuine design tension. A zero-rated service must remain useful enough for education, health and government transactions, yet it cannot become an unrestricted route around paid mobile access. Annual audits are intended to confirm that listed entities remain eligible. The rules therefore create conditional access rather than an unlimited entitlement."
+      ],
+      "source_refs": [2, 3]
+    },
+    {
+      "heading": "Why the portal matters for digital public services",
+      "paragraphs": [
+        "For people who rely on prepaid mobile data, the cost of opening a government page, downloading guidance or checking a public-service requirement can determine whether an online service is practical. A common portal can reduce administrative friction for departments and qualifying organisations while giving ICASA and network operators one workflow for assessment, approval and implementation.",
+        "The potential benefit is larger than a cheaper website visit. Zero-rated access can make digital-first public services more inclusive only when the underlying pages are mobile-friendly, accessible, current and designed to work with low bandwidth. A large page filled with excluded third-party components may technically qualify while delivering little real benefit. The initiative should therefore be judged by successful public tasks, not only by the number of approved domains."
+      ],
+      "source_refs": [1, 3, 5]
+    },
+    {
+      "heading": "What is confirmed—and what remains to be tested",
+      "paragraphs": [
+        "The portal is live, ICASA has published the eligibility framework, and the 15 January 2027 implementation date is stated in the regulator’s launch notice. Independent coverage confirms that the launch came roughly six weeks before that deadline. What is not yet established is how many organisations will apply, how quickly individual networks will activate approved domains, or whether technically complex sites will work consistently without unexpected data charges.",
+        "The useful next question is therefore not whether zero-rating is good in principle, but whether citizens can complete important tasks without hidden data costs across every participating network. Transparent lists of approved domains, activation dates and known exclusions would make that test possible. Until usage evidence is available, the portal is a meaningful piece of digital infrastructure with an outcome that still depends on implementation."
+      ],
+      "source_refs": [1, 2, 4, 5]
+    }
+  ],
+  "sources": [
+    {
+      "title": "ICASA launches South Africa’s first zero-rating portal to expand access to essential mobile services",
+      "url": "https://www.icasa.org.za/news/2026/icasa-launches-south-africas-first-zero-rating-portal-to-expand-access-to-essential-mobile-services",
+      "primary": true,
+      "accessed_date": "2026-12-04",
+      "published_date": "2026-12-02"
+    },
+    {
+      "title": "Government Gazette Notice 2450 of 2024: Process for submitting applications for mobile content to be zero rated",
+      "url": "https://www.gov.za/sites/default/files/gcis_document/202405/50612-gen2450.pdf",
+      "primary": true,
+      "accessed_date": "2026-12-04",
+      "published_date": "2024-05-02"
+    },
+    {
+      "title": "Applying for zero-rating of .gov.za websites",
+      "url": "https://www.gcis.gov.za/guidelines/website/zero-rating",
+      "primary": true,
+      "accessed_date": "2026-12-04"
+    },
+    {
+      "title": "Icasa opens zero-rating portal six weeks before deadline",
+      "url": "https://techcentral.co.za/icasa-zero-rating-portal-deadline/289006/",
+      "primary": false,
+      "accessed_date": "2026-12-04",
+      "published_date": "2026-12-02"
+    },
+    {
+      "title": "ICASA streamlines applications for zero-rated content",
+      "url": "https://www.itweb.co.za/article/icasa-streamlines-applications-for-zero-rated-content/O2rQGqAE1oGqd1ea",
+      "primary": false,
+      "accessed_date": "2026-12-04",
+      "published_date": "2026-12-03"
+    }
+  ]
+}
