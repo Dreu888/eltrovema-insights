@@ -56,6 +56,10 @@
     {
       "slug": "2026-12-04-icasa-zero-rating-portal-mobile-data-access",
       "sha256": "c29c4d7c69a59a73a2edc2817479fc3f72321892b27451ebe801912806fb8659"
+    },
+    {
+      "slug": "2026-12-07-transnet-cyberattack-container-terminals-force-majeure",
+      "sha256": "17a4aef0a2f852e0049d73891bdae347592d4045cb1f2da1396dd43d8d34c604"
     }
   ]
 }
